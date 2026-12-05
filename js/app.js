@@ -71,19 +71,16 @@ if (form) {
 
 function buildWhatsAppText({ name, email, service, message }) {
   const serviceLabel = {
-    web:            'Diseño Web',
-    branding:       'Identidad de Marca',
-    'branding-numer': 'Branding + Análisis Numerológico',
-    '3d':           'Impresión 3D',
-    software:       'Desarrollo de Software',
-    otro:           'Otro',
-    auditoria:      'Auditoría Web (Accesibilidad + CO₂)',
+    novios: 'Topper para torta de novios',
+    cumple: 'Personaje para torta de cumpleaños',
+    adorno: 'Adorno o figura de recuerdo',
+    otro:   'Otro personaje a pedido',
   }[service] ?? service;
 
   const text = [
     `Hola! Soy *${name}*`,
     email   ? `📧 ${email}`                : '',
-    service ? `🛠 Servicio: ${serviceLabel}` : '',
+    service ? `🎂 Figura: ${serviceLabel}` : '',
     message ? `\n${message}`               : '',
   ]
     .filter(Boolean)
