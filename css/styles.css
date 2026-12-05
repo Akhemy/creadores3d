@@ -886,34 +886,6 @@ select:focus-visible {
 }
 
 /* ════════════════════════════════════════
-   OFFLINE BANNER
-   ════════════════════════════════════════ */
-.offline-banner {
-  position: fixed;
-  top: var(--header-h);
-  left: 0; right: 0;
-  z-index: 850;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: .5rem;
-  padding: .6rem 1rem;
-  background: #92400e;
-  color: #fef3c7;
-  font-size: .82rem;
-  font-weight: 600;
-  transform: translateY(-100%);
-  transition: transform .4s var(--ease-out);
-}
-.is-offline .offline-banner {
-  transform: none;
-  aria-hidden: false;
-}
-.is-offline .offline-banner[aria-hidden="true"] {
-  aria-hidden: false;
-}
-
-/* ════════════════════════════════════════
    TOAST
    ════════════════════════════════════════ */
 .toast {

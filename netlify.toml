@@ -6,3 +6,9 @@
 
 [build.processing.html]
   pretty_urls = true
+
+# sw.js de autodesinstalación: que nunca quede en caché
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache, no-store, must-revalidate"
